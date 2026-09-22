@@ -72,11 +72,11 @@ Whether it's for print or the web, I'm on a quest for happyness, one pixel at a 
 
 #### Blog
 <!-- BLOG-POST-LIST:START -->
+- [What I Built Next — Part 3: Building GrimeCall](https://hmz.ie/what-i-built-next-3/)
 - [What I Built Next — Part 2 | The Homelab Rabbit Hole](https://hmz.ie/what-i-built-next-2/)
 - [What I Built Next — Part 1](https://hmz.ie/what-i-built-next-1/)
 - [Exploring Essential JavaScript Concepts](https://hmz.ie/exploring-essential-javascript-concepts/)
 - [Umm Kulthum Encyclopedia - موسوعة أم كلثوم](https://hmz.ie/umm-kulthum-encyclopedia/)
-- [FAQ: Everything You Need to Know About Peace Commissioners in Ireland](https://hmz.ie/peace-commissioner-faq/)
 <!-- BLOG-POST-LIST:END -->
 
 [...more ](https://www.hmz.ie)
